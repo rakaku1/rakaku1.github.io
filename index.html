@@ -147,7 +147,7 @@
                             text-align: center;
                             width: 50%;">Raka Kurniawan</h1>
                     <p style="color: white;"><em>Mahasiswa SI, Semester 3</em></p>
-                      <a href="hidupkan.html">ide cemerlang</a>
+                      
                 <nav>
                 <ul class="box">
                  <div class="abox">
@@ -164,6 +164,29 @@
 </header>
         <hr>
 <main>
+         <script>
+            function light (sw) {
+                var pic;
+                if (sw == 0) {
+                    pic = "lampumati.png";
+                } else {
+                    pic = "lampuhidup.png";
+                }
+            }
+            document.getElementById('myImage').src = pic;
+
+        
+        </script>
+
+        <img id="myImage" src="lampumati.png"
+        width="100" height="100">
+
+        <p>
+            <button type="button"
+            onclick="light(1)">Hidupkan</button>
+            <button type="button"
+            onclick="light(0)">Matikan</button>
+</p>
                 <h2>Aktivitas Akademik:</h2>
                 <h3>A. Berpartisipasi di organisasi BEM</h3>
                 <img src="/image/IMG-20261117-WA0012.jpg" width="300" height="200">
