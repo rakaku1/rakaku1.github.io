@@ -165,28 +165,12 @@
         <hr>
 <main>
          <script>
-            function light (sw) {
-                var pic;
-                if (sw == 0) {
-                    pic = "lampumati.png";
-                } else {
-                    pic = "lampuhidup.png";
-                }
-            }
-            document.getElementById('myImage').src = pic;
+          
 
         
         </script>
 
-        <img id="myImage" src="lampumati.png"
-        width="100" height="100">
-
-        <p>
-            <button type="button"
-            onclick="light(1)">Hidupkan</button>
-            <button type="button"
-            onclick="light(0)">Matikan</button>
-</p>
+      
                 <h2>Aktivitas Akademik:</h2>
                 <h3>A. Berpartisipasi di organisasi BEM</h3>
                 <img src="/image/IMG-20261117-WA0012.jpg" width="300" height="200">
@@ -212,11 +196,14 @@
 <aside>
                 <p><strong>Tautan eksternal</strong></p>
                 <ol>
-                    <li><a href="https://www.skeptia.my.id"><button>Website Utama</button></a></li>
+                   
                     <li><a href="https://www.github.com"><button>Github</button></a></li>
                     <li><a href="https://www.wikipedia.org"><button>Wikipedia</button></a></li>
                     <li><a href="https://www.w3schools.com"><button>W3Schools</button></a></li>
                 </ol>
+         <button onlclick ="show()">Contoh Website Utama</button>
+        <p id="secret">*******</p>
+        <script src="script.js"> </script>
 </aside>
         
 <footer>
